@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "FreightFlow",
+    "slug": "freightflow",
+    "scheme": "freightflow",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+
+    "experiments": {
+      "typedRoutes": false
+    },
+
+    "extra": {
+      "supabaseUrl": "https://zlwlntuleeurjznmmmfe.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inpsd2xudHVsZWV1cmp6bm1tbWZlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM3ODM2NTMsImV4cCI6MjA3OTM1OTY1M30.NmB4DHn08Ga5BRARObooJH7OmjFalboGlF4ou8IC3YY"
+    }
+  }
+}
